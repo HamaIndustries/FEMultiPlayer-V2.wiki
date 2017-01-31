@@ -3,7 +3,7 @@
 
 ***
 
-Simply put, this is a fangame made by those who are in love tactical roleplaying games such as Fire Emblem and want to enjoy a free, online, multiplayer experience. The game run peer-to-peer with one player hosting and another player joining the host's "server". This game has no central server by design, therefore allowing the game to live on indefinitely.
+Simply put, this is a fangame made by those who are in love with tactical roleplaying games such as Fire Emblem and want to enjoy a free, online, multiplayer experience. The game run peer-to-peer with one player hosting and another player joining the host's "server". This game has no central server by design, therefore allowing the game to live on indefinitely.
 
 ***
 
