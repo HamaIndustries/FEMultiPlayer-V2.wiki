@@ -17,8 +17,8 @@ Do you (*yes, you!*) love tactical RPGs such as Fire Emblem, Final Fantasy Tacti
 
 ## Current Volunteers Helping Make This All Possible:
 
-@eliatlarge - Maintainer / Co-Lead Programmer  
-@rayrobdod - Co-Lead Programmer  
-@purplemandown - Programmer  
+**@eliatlarge** - Maintainer / Co-Lead Programmer  
+**@rayrobdod** - Co-Lead Programmer  
+**@purplemandown** - Programmer  
 
-@SapphireTactician - Quality Assurance Lead
+**@SapphireTactician** - Quality Assurance Lead
