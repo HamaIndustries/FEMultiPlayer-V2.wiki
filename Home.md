@@ -19,7 +19,7 @@ Do you (*yes, you!*) love tactical RPGs such as Fire Emblem, Final Fantasy Tacti
 
 **@eliatlarge** - Maintainer / Co-Lead Programmer  
 **@rayrobdod** - Co-Lead Programmer  
-**@purplemandown** - Programmer
+**@purplemandown** - Programmer  
 **@wellme** - Programmer  
 
 **@SapphireTactician** - Quality Assurance Lead
