@@ -10,4 +10,7 @@
 ### 2.0.0
 
 * Project migration / rewrite from Slick2D to LibGDX which should hopefully resolve [#42](https://github.com/eliatlarge/FEMultiPlayer-V2/issues/42)
-* Discontinue use of placeholder assets
+
+### Future
+
+* Discontinue use of placeholder assets.
