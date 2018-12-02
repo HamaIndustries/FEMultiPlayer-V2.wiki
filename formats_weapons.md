@@ -66,7 +66,7 @@ No units are part of the `-` effectiveness class. `Armor` represents units weari
 
 The effectiveness damage is 3 times mt, except in the case of Sol Katti whose effective damage is 2 times mt.
 
-A proposed extension is to change the format to `([A-Za-z]+)(?:\u00D7(\d+))?` (or maybe a ` ` (U+20) instead of a `×` (U+D7)) an effectiveness class followed by the separator followed by a number, where the effectiveness class is the same, and the number is the damage multiplier. If the number is missing, it defaults to 3. This will replace the hard-coding of Sol Katti's effectiveness.
+A proposed extension is to change the format to an effectiveness class followed by a space (U+20) followed by a number, e.g. `Armor 2`, where the effectiveness class is the same, and the number is the damage multiplier. If the number is missing, it defaults to 3. This is to replace the hard-coding of Sol Katti's effectiveness.
 
 ### Pref
 
