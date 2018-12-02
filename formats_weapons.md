@@ -103,3 +103,7 @@ Possible use is that a ruleset may specify a limited stock of an inventory. For 
 "Legendary" weapon per team, a team may not have more than one item with the "Legendary" category
 
 E.g. Brave, HighCrit, Legendary, Effective, Unbuyable
+
+### Icon
+
+Currently, a weapon's icon is determined by indexing into `res\gui\gui_weaponIcon.png`. If weapons become moddable, there will probably need to be some other way to associate icons with weapons.
